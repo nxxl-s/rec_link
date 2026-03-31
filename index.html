@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Cute Finds & Accessories ✨</title>
+    <style>
+        /* Imports a cute, rounded font from Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+        :root {
+            --primary-bg: #fff0f5; /* Lavender blush background */
+            --nav-bg: #ffb6c1; /* Light pink */
+            --text-color: #5d4037; /* Soft brown text instead of harsh black */
+            --card-bg: #ffffff;
+            --hover-color: #ff69b4; /* Hot pink for hovering */
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* The Navigation Bar */
+        nav {
+            background-color: var(--nav-bg);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+            margin: 0 10px;
+            padding: 8px 20px;
+            border-radius: 25px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: var(--hover-color);
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            color: var(--hover-color);
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.8;
+        }
+
+        /* The Grid for your Products */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 25px 20px;
+            text-align: center;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.04);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-emoji {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0;
+            font-size: 1.3em;
+            color: var(--hover-color);
+        }
+
+        .buy-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background-color: var(--nav-bg);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: background 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: var(--hover-color);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="active">🏠 Home</a>
+        <a href="nails.html" >💅 Nails</a>
+        <a href="accessories.html">🎀 Hair & Cute Stuff</a>
+    </nav>
+
+    <header>
+        <h1>✨ My Aesthetic Finds ✨</h1>
+        <p>Your guide to the absolute cutest accessories!</p>
+    </header>
+
+    <div class="container">
+        <div class="product-card">
+            <div class="product-emoji">💅</div>
+            <h3>Pastel Press-On Nails</h3>
+            <p>Salon-quality gel nails you can pop on at home in 5 minutes.</p>
+            <a href="YOUR_AMAZON_LINK_HERE" class="buy-btn" target="_blank">Shop 💖</a>
+        </div>
+
+        <div class="product-card">
+            <div class="product-emoji">🎀</div>
+            <h3>Pearl Hairclips</h3>
+            <p>The perfect vintage touch to hold back your hair.</p>
+            <a href="YOUR_AMAZON_LINK_HERE" class="buy-btn" target="_blank">Shop 💖</a>
+        </div>
+
+        <div class="product-card">
+            <div class="product-emoji">🧶</div>
+            <h3>Chunky Crochet Scrunchies</h3>
+            <p>Super soft handmade-style scrunchies that won't damage your hair.</p>
+            <a href="YOUR_AMAZON_LINK_HERE" class="buy-btn" target="_blank">Shop 💖</a>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-emoji">🧸</div>
+            <h3>Fluffy Skincare Headbands</h3>
+            <p>Keep your hair perfectly out of the way while doing your routine.</p>
